@@ -1,0 +1,46 @@
+openapi: 3.0.0
+info:
+  title: Event Booking API
+  version: 1.0.0
+
+paths:
+
+  /events:
+    get:
+      summary: Get all events
+      responses:
+        200:
+          description: success
+
+    post:
+      summary: Create event
+      requestBody:
+        required: true
+      responses:
+        200:
+          description: created
+
+  /bookings:
+    post:
+      summary: Book ticket
+      responses:
+        200:
+          description: success
+
+  /users/{id}/bookings:
+    get:
+      summary: Get user bookings
+      parameters:
+        - in: path
+          name: id
+          required: true
+      responses:
+        200:
+          description: success
+
+  /events/{id}/attendance:
+    post:
+      summary: mark attendance
+      responses:
+        200:
+          description: success

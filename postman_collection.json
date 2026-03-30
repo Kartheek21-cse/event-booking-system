@@ -1,0 +1,60 @@
+{
+ "info": {
+  "name": "Event Booking API"
+ },
+ "item": [
+
+  {
+   "name": "Create Event",
+   "request": {
+    "method": "POST",
+    "url": "http://localhost:3000/events",
+    "body": {
+     "mode": "raw",
+     "raw": "{ \"title\":\"Concert\",\"event_date\":\"2026-04-10 18:00:00\",\"total_capacity\":100 }"
+    }
+   }
+  },
+
+  {
+   "name": "Get Events",
+   "request": {
+    "method": "GET",
+    "url": "http://localhost:3000/events"
+   }
+  },
+
+  {
+   "name": "Book Ticket",
+   "request": {
+    "method": "POST",
+    "url": "http://localhost:3000/bookings",
+    "body": {
+     "mode": "raw",
+     "raw": "{ \"user_id\":1,\"event_id\":1,\"tickets\":2 }"
+    }
+   }
+  },
+
+  {
+   "name": "User Bookings",
+   "request": {
+    "method": "GET",
+    "url": "http://localhost:3000/users/1/bookings"
+   }
+  },
+
+  {
+   "name": "Mark Attendance",
+   "request": {
+    "method": "POST",
+    "url": "http://localhost:3000/events/1/attendance",
+    "body": {
+     "mode": "raw",
+     "raw": "{ \"code\":\"BOOKING_CODE_HERE\" }"
+    }
+   }
+  }
+
+ ]
+}
