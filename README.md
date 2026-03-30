@@ -218,6 +218,24 @@ mark attendance
 
 ---
 
+## Run using Docker
+
+Make sure Docker Desktop is installed.
+
+Start project:
+
+docker-compose up
+
+API will run at:
+
+http://localhost:3000/events
+
+MySQL runs internally in container.
+
+No manual DB setup needed.
+
+-----
+
 ## Author
 
 Developed as part of backend assessment task.
