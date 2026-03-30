@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Event Booking System API
 
 RESTful API built using Node.js (Express) and MySQL for managing events, ticket bookings and attendance tracking.
@@ -220,3 +221,7 @@ mark attendance
 ## Author
 
 Developed as part of backend assessment task.
+=======
+# event-booking-system
+A backend application where users can book tickets for upcoming events 
+>>>>>>> 6a36242ef8396de1b16ab8eba2849a161778bac3
